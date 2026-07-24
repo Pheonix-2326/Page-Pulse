@@ -181,7 +181,7 @@ Interactive API documentation is available at `/docs` while the application is r
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Pheonix-2326/Page-Pulse.git
 cd Page-Pulse
 ```
 
