@@ -4,7 +4,11 @@ Page Pulse is a lightweight web auditing tool that accepts a webpage URL, fetche
 
 It provides a simple web interface as well as a JSON API for inspecting HTTP status, response time, page metadata, heading structure, images, and approximate word count.
 
-> Built for the Digital Heroes Training Task.
+## Live Demo
+
+[Open the live Page Pulse application](https://page-pulse-us5e.onrender.com/)
+
+> Built for the [Digital Heroes Training Task](https://digitalheroesco.com/).
 
 ---
 
@@ -307,8 +311,8 @@ I would also consider adding richer audit information such as canonical URLs, he
 
 ---
 
-## AI Usage
+## Use of AI
 
-AI was used as a development assistant during the project for discussing architecture, reviewing implementation choices, debugging, and suggesting test scenarios and documentation structure.
+During the development process, I used AI in discussions about the architecture of the project, learning about security-related concerns like SSRF, debugging problems, analyzing the implementation, and considering test cases.
 
-The application was built and tested incrementally rather than submitting a generated project unchanged. Implementation decisions were reviewed during development, the API was manually exercised against both successful and failure scenarios, and the final behavior was verified with automated tests.
+I have not used the suggestions provided by the AI in the original way. Instead, I have implemented and tested the project iteratively, fine-tuned the URL validation and error handling based on the actual testing of errors, manually tested the API and front-end, and run tests to verify the result.
