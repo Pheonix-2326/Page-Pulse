@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Page Pulse</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="hero">
+            <h1>Page Pulse</h1>
+            <p>
+                Quickly inspect the essential details of any webpage.
+            </p>
+        </header>
+
+
+        <section class="audit-section">
+
+            <form id="audit-form">
+
+                <label for="url-input">
+                    Website URL
+                </label>
+
+                <div class="input-group">
+
+                    <input
+                        type="url"
+                        id="url-input"
+                        placeholder="https://example.com"
+                        required
+                    >
+
+                    <button type="submit" id="audit-button">
+                        Audit Page
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p id="error-message" class="error-message" hidden></p>
+
+        </section>
+
+
+        <section id="results" class="results" hidden>
+
+            <div class="results-header">
+                <div>
+                    <p class="section-label">Audit result</p>
+                    <h2 id="result-url">Website</h2>
+                </div>
+            </div>
+
+
+            <div class="metrics">
+
+                <article class="metric-card">
+                    <span>HTTP Status</span>
+                    <strong id="status-code">—</strong>
+                </article>
+
+                <article class="metric-card">
+                    <span>Response Time</span>
+                    <strong id="response-time">—</strong>
+                </article>
+
+            </div>
+
+
+            <div class="report">
+
+                <div class="report-item">
+                    <span>Page Title</span>
+                    <p id="page-title">—</p>
+                </div>
+
+
+                <div class="report-item">
+                    <span>Meta Description</span>
+                    <p id="meta-description">—</p>
+                </div>
+
+
+                <div class="report-grid">
+
+                    <div class="report-item">
+                        <span>H1 Headings</span>
+                        <p id="h1-count">—</p>
+                    </div>
+
+                    <div class="report-item">
+                        <span>Approx. Word Count</span>
+                        <p id="word-count">—</p>
+                    </div>
+
+                    <div class="report-item">
+                        <span>Total Images</span>
+                        <p id="total-images">—</p>
+                    </div>
+
+                    <div class="report-item">
+                        <span>Images Missing Alt Text</span>
+                        <p id="missing-alt">—</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>
+            Built for
+            <a
+                href="https://digitalheroesco.com"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Digital Heroes Training Task
+            </a>
+        </p>
+    </footer>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
